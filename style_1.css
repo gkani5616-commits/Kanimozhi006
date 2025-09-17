@@ -1,0 +1,95 @@
+/* General Styles */
+
+body {
+
+  font-family: Arial, sans-serif;
+
+  margin: 0;
+
+  padding: 0;
+
+  background: #eef3f8;
+
+  color: #333;
+
+}
+
+/* Header with profile */
+
+header {
+
+  background: #4a90e2;
+
+  color: white;
+
+  padding: 20px;
+
+}
+
+.profile-container {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 20px;
+
+  justify-content: center;
+
+}
+
+.profile-pic {
+
+  width: 100px;
+
+  height: 100px;
+
+  border-radius: 50%;
+
+  border: 3px solid white;
+
+  object-fit: cover;
+
+}
+
+/* Cards */
+
+.card {
+
+  background: white;
+
+  margin: 20px auto;
+
+  padding: 20px;
+
+  max-width: 500px;
+
+  border-radius: 10px;
+
+  box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+
+  transition: transform 0.3s;
+
+}
+
+.card:hover {
+
+  transform: scale(1.05);
+
+}
+
+/* Footer */
+
+footer {
+
+  text-align: center;
+
+  background: #333;
+
+  color: white;
+
+  padding: 10px;
+
+  margin-top: 20px;
+
+}
